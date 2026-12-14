@@ -1,6 +1,6 @@
 # NeetCode 250
 
-My solutions to the [NeetCode 250](https://neetcode.io/practice/practice/neetcode250), grouped by topic. Solutions are pushed from LeetCode by [LeetHub](https://github.com/arunbhardwaj/LeetHub-2.0); this index is rebuilt automatically on every push.
+My solutions to the [NeetCode 250](https://neetcode.io/practice/practice/neetcode250), grouped by topic. Solutions are pushed from LeetCode by [LeetHub](https://github.com/arunbhardwaj/LeetHub-2.0); this index is rebuilt automatically on every push. When I submit another approach to a problem, the earlier ones are kept as `approach-1`, `approach-2`, … in its folder.
 
 **Progress: 1 / 250** `░░░░░░░░░░░░░░░░░░░░` 0%
 
@@ -31,7 +31,7 @@ My solutions to the [NeetCode 250](https://neetcode.io/practice/practice/neetcod
 
 | | Problem | Difficulty | Solution |
 |---|---|---|---|
-| ✅ | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | 🟢 Easy | [Code](1929-concatenation-of-array/) |
+| ✅ | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | 🟢 Easy | [Code](1929-concatenation-of-array/) · 2 approaches |
 | ⬜ | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | 🟢 Easy |  |
 | ⬜ | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | 🟢 Easy |  |
 | ⬜ | [Two Sum](https://leetcode.com/problems/two-sum/) | 🟢 Easy |  |
