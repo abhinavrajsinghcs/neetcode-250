@@ -2,11 +2,11 @@
 
 My solutions to the [NeetCode 250](https://neetcode.io/practice/practice/neetcode250), grouped by topic. Solutions are pushed from LeetCode by [LeetHub](https://github.com/arunbhardwaj/LeetHub-2.0); this index is rebuilt automatically on every push. When I submit another approach to a problem, the earlier ones are kept as `approach-1`, `approach-2`, … in its folder.
 
-**Progress: 2 / 250** `░░░░░░░░░░░░░░░░░░░░` 0%
+**Progress: 3 / 250** `░░░░░░░░░░░░░░░░░░░░` 1%
 
 | Topic | Solved |
 |---|---|
-| [Arrays & Hashing](#arrays--hashing) | 2 / 22  |
+| [Arrays & Hashing](#arrays--hashing) | 3 / 22  |
 | [Two Pointers](#two-pointers) | 0 / 13  |
 | [Sliding Window](#sliding-window) | 0 / 9  |
 | [Stack](#stack) | 0 / 14  |
@@ -27,13 +27,13 @@ My solutions to the [NeetCode 250](https://neetcode.io/practice/practice/neetcod
 
 ## Arrays & Hashing
 
-2 / 22 solved
+3 / 22 solved
 
 | | Problem | Difficulty | Solution |
 |---|---|---|---|
 | ✅ | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | 🟢 Easy | [Code](1929-concatenation-of-array/) · 2 approaches |
 | ✅ | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | 🟢 Easy | [Code](0217-contains-duplicate/) |
-| ⬜ | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | 🟢 Easy |  |
+| ✅ | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | 🟢 Easy | [Code](0242-valid-anagram/) |
 | ⬜ | [Two Sum](https://leetcode.com/problems/two-sum/) | 🟢 Easy |  |
 | ⬜ | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | 🟢 Easy |  |
 | ⬜ | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | 🟡 Medium |  |
@@ -400,19 +400,3 @@ My solutions to the [NeetCode 250](https://neetcode.io/practice/practice/neetcod
 | ⬜ | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | 🟡 Medium |  |
 | ⬜ | [Bitwise AND of Numbers Range](https://leetcode.com/problems/bitwise-and-of-numbers-range/) | 🟡 Medium |  |
 | ⬜ | [Minimum Array End](https://leetcode.com/problems/minimum-array-end/) | 🟡 Medium |  |
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Hash Table
-|  |
-| ------- |
-| [0242-valid-anagram](https://github.com/abhinavrajsinghcs/neetcode-250/tree/master/0242-valid-anagram) |
-## String
-|  |
-| ------- |
-| [0242-valid-anagram](https://github.com/abhinavrajsinghcs/neetcode-250/tree/master/0242-valid-anagram) |
-## Sorting
-|  |
-| ------- |
-| [0242-valid-anagram](https://github.com/abhinavrajsinghcs/neetcode-250/tree/master/0242-valid-anagram) |
-<!---LeetCode Topics End-->
