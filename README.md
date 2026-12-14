@@ -400,3 +400,19 @@ My solutions to the [NeetCode 250](https://neetcode.io/practice/practice/neetcod
 | ⬜ | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | 🟡 Medium |  |
 | ⬜ | [Bitwise AND of Numbers Range](https://leetcode.com/problems/bitwise-and-of-numbers-range/) | 🟡 Medium |  |
 | ⬜ | [Minimum Array End](https://leetcode.com/problems/minimum-array-end/) | 🟡 Medium |  |
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Hash Table
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/abhinavrajsinghcs/neetcode-250/tree/master/0242-valid-anagram) |
+## String
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/abhinavrajsinghcs/neetcode-250/tree/master/0242-valid-anagram) |
+## Sorting
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/abhinavrajsinghcs/neetcode-250/tree/master/0242-valid-anagram) |
+<!---LeetCode Topics End-->
