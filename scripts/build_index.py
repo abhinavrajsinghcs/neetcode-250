@@ -21,8 +21,9 @@ def find_solutions():
         if not path.is_dir() or SKIP & set(path.relative_to(ROOT).parts):
             continue
         m = re.fullmatch(r"\d+-(.+)", path.name)
-        if m and any(f.is_file() for f in path.iterdir()):
-            found.setdefault(m.group(1).lower(), path.relative_to(ROOT))
+        files = [f for f in path.iterdir() if f.is_file() and f.suffix.lower() != ".md"]
+        if m and files:
+            found.setdefault(m.group(1).lower(), (path.relative_to(ROOT), len(files)))
     return found
 
 
@@ -47,7 +48,8 @@ def main():
         "My solutions to the [NeetCode 250](https://neetcode.io/practice/practice/neetcode250), "
         "grouped by topic. Solutions are pushed from LeetCode by "
         "[LeetHub](https://github.com/arunbhardwaj/LeetHub-2.0); this index is rebuilt "
-        "automatically on every push.",
+        "automatically on every push. When I submit another approach to a problem, the "
+        "earlier ones are kept as `approach-1`, `approach-2`, … in its folder.",
         "",
         f"**Progress: {done} / {len(PROBLEMS)}** `{bar(done, len(PROBLEMS))}` "
         f"{100 * done // len(PROBLEMS)}%",
@@ -67,7 +69,10 @@ def main():
         for p in items:
             slug = p["link"].strip("/")
             sol = solved.get(slug.lower())
-            link = f"[Code]({sol.as_posix()}/)" if sol else ""
+            link = ""
+            if sol:
+                folder, count = sol
+                link = f"[Code]({folder.as_posix()}/)" + (f" · {count} approaches" if count > 1 else "")
             out.append(f"| {'✅' if sol else '⬜'} | [{p['problem']}](https://leetcode.com/problems/{slug}/) "
                        f"| {DIFF.get(p['difficulty'], p['difficulty'])} | {link} |")
 
