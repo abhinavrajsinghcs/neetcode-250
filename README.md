@@ -38,7 +38,7 @@ My solutions to the [NeetCode 250](https://neetcode.io/practice/practice/neetcod
 | ✅ | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | 🟢 Easy | [Code](0014-longest-common-prefix/) |
 | ⬜ | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | 🟡 Medium |  |
 | ✅ | [Remove Element](https://leetcode.com/problems/remove-element/) | 🟢 Easy | [Code](0027-remove-element/) |
-| ✅ | [Majority Element](https://leetcode.com/problems/majority-element/) | 🟢 Easy | [Code](0169-majority-element/) |
+| ✅ | [Majority Element](https://leetcode.com/problems/majority-element/) | 🟢 Easy | [Code](0169-majority-element/) · 2 approaches |
 | ⬜ | [Design HashSet](https://leetcode.com/problems/design-hashset/) | 🟢 Easy |  |
 | ⬜ | [Design HashMap](https://leetcode.com/problems/design-hashmap/) | 🟢 Easy |  |
 | ⬜ | [Sort an Array](https://leetcode.com/problems/sort-an-array/) | 🟡 Medium |  |
