@@ -40,7 +40,7 @@ My solutions to the [NeetCode 250](https://neetcode.io/practice/practice/neetcod
 | ✅ | [Remove Element](https://leetcode.com/problems/remove-element/) | 🟢 Easy | [Code](0027-remove-element/) |
 | ✅ | [Majority Element](https://leetcode.com/problems/majority-element/) | 🟢 Easy | [Code](0169-majority-element/) · 2 approaches |
 | ✅ | [Design HashSet](https://leetcode.com/problems/design-hashset/) | 🟢 Easy | [Code](0705-design-hashset/) |
-| ✅ | [Design HashMap](https://leetcode.com/problems/design-hashmap/) | 🟢 Easy | [Code](0706-design-hashmap/) |
+| ✅ | [Design HashMap](https://leetcode.com/problems/design-hashmap/) | 🟢 Easy | [Code](0706-design-hashmap/) · 2 approaches |
 | ⬜ | [Sort an Array](https://leetcode.com/problems/sort-an-array/) | 🟡 Medium |  |
 | ⬜ | [Sort Colors](https://leetcode.com/problems/sort-colors/) | 🟡 Medium |  |
 | ⬜ | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | 🟡 Medium |  |
