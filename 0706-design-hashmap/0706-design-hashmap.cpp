@@ -1,8 +1,8 @@
 class MyHashMap {
 public:
-    int hashmap[1000001];
-    MyHashMap() {
-        fill(hashmap, hashmap + 1000001, -1);
+    vector<int> hashmap;
+    MyHashMap() : hashmap(1000001, -1){
+    //hashmap.assign(1000001, -1);
     }
     
     void put(int key, int value) {
