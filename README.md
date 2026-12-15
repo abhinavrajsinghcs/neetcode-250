@@ -2,11 +2,11 @@
 
 My solutions to the [NeetCode 250](https://neetcode.io/practice/practice/neetcode250), grouped by topic. Solutions are pushed from LeetCode by [LeetHub](https://github.com/arunbhardwaj/LeetHub-2.0); this index is rebuilt automatically on every push. When I submit another approach to a problem, the earlier ones are kept as `approach-1`, `approach-2`, … in its folder.
 
-**Progress: 6 / 250** `░░░░░░░░░░░░░░░░░░░░` 2%
+**Progress: 7 / 250** `█░░░░░░░░░░░░░░░░░░░` 2%
 
 | Topic | Solved |
 |---|---|
-| [Arrays & Hashing](#arrays--hashing) | 6 / 22  |
+| [Arrays & Hashing](#arrays--hashing) | 7 / 22  |
 | [Two Pointers](#two-pointers) | 0 / 13  |
 | [Sliding Window](#sliding-window) | 0 / 9  |
 | [Stack](#stack) | 0 / 14  |
@@ -27,7 +27,7 @@ My solutions to the [NeetCode 250](https://neetcode.io/practice/practice/neetcod
 
 ## Arrays & Hashing
 
-6 / 22 solved
+7 / 22 solved
 
 | | Problem | Difficulty | Solution |
 |---|---|---|---|
@@ -38,7 +38,7 @@ My solutions to the [NeetCode 250](https://neetcode.io/practice/practice/neetcod
 | ✅ | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | 🟢 Easy | [Code](0014-longest-common-prefix/) |
 | ⬜ | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | 🟡 Medium |  |
 | ✅ | [Remove Element](https://leetcode.com/problems/remove-element/) | 🟢 Easy | [Code](0027-remove-element/) |
-| ⬜ | [Majority Element](https://leetcode.com/problems/majority-element/) | 🟢 Easy |  |
+| ✅ | [Majority Element](https://leetcode.com/problems/majority-element/) | 🟢 Easy | [Code](0169-majority-element/) |
 | ⬜ | [Design HashSet](https://leetcode.com/problems/design-hashset/) | 🟢 Easy |  |
 | ⬜ | [Design HashMap](https://leetcode.com/problems/design-hashmap/) | 🟢 Easy |  |
 | ⬜ | [Sort an Array](https://leetcode.com/problems/sort-an-array/) | 🟡 Medium |  |
