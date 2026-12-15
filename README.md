@@ -2,11 +2,11 @@
 
 My solutions to the [NeetCode 250](https://neetcode.io/practice/practice/neetcode250), grouped by topic. Solutions are pushed from LeetCode by [LeetHub](https://github.com/arunbhardwaj/LeetHub-2.0); this index is rebuilt automatically on every push. When I submit another approach to a problem, the earlier ones are kept as `approach-1`, `approach-2`, … in its folder.
 
-**Progress: 8 / 250** `█░░░░░░░░░░░░░░░░░░░` 3%
+**Progress: 9 / 250** `█░░░░░░░░░░░░░░░░░░░` 3%
 
 | Topic | Solved |
 |---|---|
-| [Arrays & Hashing](#arrays--hashing) | 8 / 22  |
+| [Arrays & Hashing](#arrays--hashing) | 9 / 22  |
 | [Two Pointers](#two-pointers) | 0 / 13  |
 | [Sliding Window](#sliding-window) | 0 / 9  |
 | [Stack](#stack) | 0 / 14  |
@@ -27,7 +27,7 @@ My solutions to the [NeetCode 250](https://neetcode.io/practice/practice/neetcod
 
 ## Arrays & Hashing
 
-8 / 22 solved
+9 / 22 solved
 
 | | Problem | Difficulty | Solution |
 |---|---|---|---|
@@ -40,7 +40,7 @@ My solutions to the [NeetCode 250](https://neetcode.io/practice/practice/neetcod
 | ✅ | [Remove Element](https://leetcode.com/problems/remove-element/) | 🟢 Easy | [Code](0027-remove-element/) |
 | ✅ | [Majority Element](https://leetcode.com/problems/majority-element/) | 🟢 Easy | [Code](0169-majority-element/) · 2 approaches |
 | ✅ | [Design HashSet](https://leetcode.com/problems/design-hashset/) | 🟢 Easy | [Code](0705-design-hashset/) |
-| ⬜ | [Design HashMap](https://leetcode.com/problems/design-hashmap/) | 🟢 Easy |  |
+| ✅ | [Design HashMap](https://leetcode.com/problems/design-hashmap/) | 🟢 Easy | [Code](0706-design-hashmap/) |
 | ⬜ | [Sort an Array](https://leetcode.com/problems/sort-an-array/) | 🟡 Medium |  |
 | ⬜ | [Sort Colors](https://leetcode.com/problems/sort-colors/) | 🟡 Medium |  |
 | ⬜ | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | 🟡 Medium |  |
