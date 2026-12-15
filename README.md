@@ -2,7 +2,7 @@
 
 My solutions to the [NeetCode 250](https://neetcode.io/practice/practice/neetcode250), grouped by topic. Solutions are pushed from LeetCode by [LeetHub](https://github.com/arunbhardwaj/LeetHub-2.0); this index is rebuilt automatically on every push. When I submit another approach to a problem, the earlier ones are kept as `approach-1`, `approach-2`, … in its folder.
 
-**Progress: 14 / 250** `█░░░░░░░░░░░░░░░░░░░` 5%
+**Progress: 15 / 250** `█░░░░░░░░░░░░░░░░░░░` 6%
 
 | Topic | Solved |
 |---|---|
@@ -10,7 +10,7 @@ My solutions to the [NeetCode 250](https://neetcode.io/practice/practice/neetcod
 | [Two Pointers](#two-pointers) | 5 / 13  |
 | [Sliding Window](#sliding-window) | 0 / 9  |
 | [Stack](#stack) | 0 / 14  |
-| [Binary Search](#binary-search) | 0 / 14  |
+| [Binary Search](#binary-search) | 1 / 14  |
 | [Linked List](#linked-list) | 0 / 14  |
 | [Trees](#trees) | 0 / 23  |
 | [Heap / Priority Queue](#heap--priority-queue) | 0 / 12  |
@@ -113,11 +113,11 @@ My solutions to the [NeetCode 250](https://neetcode.io/practice/practice/neetcod
 
 ## Binary Search
 
-0 / 14 solved
+1 / 14 solved
 
 | | Problem | Difficulty | Solution |
 |---|---|---|---|
-| ⬜ | [Binary Search](https://leetcode.com/problems/binary-search/) | 🟢 Easy |  |
+| ✅ | [Binary Search](https://leetcode.com/problems/binary-search/) | 🟢 Easy | [Code](0704-binary-search/) |
 | ⬜ | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | 🟢 Easy |  |
 | ⬜ | [Guess Number Higher or Lower](https://leetcode.com/problems/guess-number-higher-or-lower/) | 🟢 Easy |  |
 | ⬜ | [Sqrt(x)](https://leetcode.com/problems/sqrtx/) | 🟢 Easy |  |
