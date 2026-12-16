@@ -2,7 +2,7 @@
 
 My solutions to the [NeetCode 250](https://neetcode.io/practice/practice/neetcode250), grouped by topic. Solutions are pushed from LeetCode by [LeetHub](https://github.com/arunbhardwaj/LeetHub-2.0); this index is rebuilt automatically on every push. When I submit another approach to a problem, the earlier ones are kept as `approach-1`, `approach-2`, … in its folder.
 
-**Progress: 35 / 250** `███░░░░░░░░░░░░░░░░░` 14%
+**Progress: 36 / 250** `███░░░░░░░░░░░░░░░░░` 14%
 
 | Topic | Solved |
 |---|---|
@@ -18,7 +18,7 @@ My solutions to the [NeetCode 250](https://neetcode.io/practice/practice/neetcod
 | [Tries](#tries) | 0 / 4  |
 | [Graphs](#graphs) | 0 / 21  |
 | [Advanced Graphs](#advanced-graphs) | 0 / 10  |
-| [1-D Dynamic Programming](#1-d-dynamic-programming) | 0 / 17  |
+| [1-D Dynamic Programming](#1-d-dynamic-programming) | 1 / 17  |
 | [2-D Dynamic Programming](#2-d-dynamic-programming) | 0 / 16  |
 | [Greedy](#greedy) | 0 / 14  |
 | [Intervals](#intervals) | 0 / 7  |
@@ -284,11 +284,11 @@ My solutions to the [NeetCode 250](https://neetcode.io/practice/practice/neetcod
 
 ## 1-D Dynamic Programming
 
-0 / 17 solved
+1 / 17 solved
 
 | | Problem | Difficulty | Solution |
 |---|---|---|---|
-| ⬜ | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | 🟢 Easy |  |
+| ✅ | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | 🟢 Easy | [Code](0070-climbing-stairs/) |
 | ⬜ | [Min Cost Climbing Stairs](https://leetcode.com/problems/min-cost-climbing-stairs/) | 🟢 Easy |  |
 | ⬜ | [N-th Tribonacci Number](https://leetcode.com/problems/n-th-tribonacci-number/) | 🟢 Easy |  |
 | ⬜ | [House Robber](https://leetcode.com/problems/house-robber/) | 🟡 Medium |  |
