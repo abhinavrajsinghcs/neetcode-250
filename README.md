@@ -2,14 +2,14 @@
 
 My solutions to the [NeetCode 250](https://neetcode.io/practice/practice/neetcode250), grouped by topic. Solutions are pushed from LeetCode by [LeetHub](https://github.com/arunbhardwaj/LeetHub-2.0); this index is rebuilt automatically on every push. When I submit another approach to a problem, the earlier ones are kept as `approach-1`, `approach-2`, … in its folder.
 
-**Progress: 26 / 250** `██░░░░░░░░░░░░░░░░░░` 10%
+**Progress: 27 / 250** `██░░░░░░░░░░░░░░░░░░` 10%
 
 | Topic | Solved |
 |---|---|
 | [Arrays & Hashing](#arrays--hashing) | 9 / 22  |
 | [Two Pointers](#two-pointers) | 5 / 13  |
 | [Sliding Window](#sliding-window) | 2 / 9  |
-| [Stack](#stack) | 3 / 14  |
+| [Stack](#stack) | 4 / 14  |
 | [Binary Search](#binary-search) | 4 / 14  |
 | [Linked List](#linked-list) | 3 / 14  |
 | [Trees](#trees) | 0 / 23  |
@@ -92,14 +92,14 @@ My solutions to the [NeetCode 250](https://neetcode.io/practice/practice/neetcod
 
 ## Stack
 
-3 / 14 solved
+4 / 14 solved
 
 | | Problem | Difficulty | Solution |
 |---|---|---|---|
 | ✅ | [Baseball Game](https://leetcode.com/problems/baseball-game/) | 🟢 Easy | [Code](0682-baseball-game/) |
 | ✅ | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | 🟢 Easy | [Code](0020-valid-parentheses/) |
 | ✅ | [Implement Stack Using Queues](https://leetcode.com/problems/implement-stack-using-queues/) | 🟢 Easy | [Code](0225-implement-stack-using-queues/) |
-| ⬜ | [Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | 🟢 Easy |  |
+| ✅ | [Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | 🟢 Easy | [Code](0232-implement-queue-using-stacks/) |
 | ⬜ | [Min Stack](https://leetcode.com/problems/min-stack/) | 🟡 Medium |  |
 | ⬜ | [Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/) | 🟡 Medium |  |
 | ⬜ | [Asteroid Collision](https://leetcode.com/problems/asteroid-collision/) | 🟡 Medium |  |
