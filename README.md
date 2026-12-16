@@ -140,7 +140,7 @@ My solutions to the [NeetCode 250](https://neetcode.io/practice/practice/neetcod
 |---|---|---|---|
 | ✅ | [Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | 🟢 Easy | [Code](0206-reverse-linked-list/) |
 | ✅ | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | 🟢 Easy | [Code](0021-merge-two-sorted-lists/) |
-| ✅ | [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) | 🟢 Easy | [Code](0141-linked-list-cycle/) |
+| ✅ | [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) | 🟢 Easy | [Code](0141-linked-list-cycle/) · 2 approaches |
 | ⬜ | [Reorder List](https://leetcode.com/problems/reorder-list/) | 🟡 Medium |  |
 | ⬜ | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | 🟡 Medium |  |
 | ⬜ | [Copy List With Random Pointer](https://leetcode.com/problems/copy-list-with-random-pointer/) | 🟡 Medium |  |
