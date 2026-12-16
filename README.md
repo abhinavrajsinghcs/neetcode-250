@@ -2,7 +2,7 @@
 
 My solutions to the [NeetCode 250](https://neetcode.io/practice/practice/neetcode250), grouped by topic. Solutions are pushed from LeetCode by [LeetHub](https://github.com/arunbhardwaj/LeetHub-2.0); this index is rebuilt automatically on every push. When I submit another approach to a problem, the earlier ones are kept as `approach-1`, `approach-2`, … in its folder.
 
-**Progress: 16 / 250** `█░░░░░░░░░░░░░░░░░░░` 6%
+**Progress: 17 / 250** `█░░░░░░░░░░░░░░░░░░░` 6%
 
 | Topic | Solved |
 |---|---|
@@ -11,7 +11,7 @@ My solutions to the [NeetCode 250](https://neetcode.io/practice/practice/neetcod
 | [Sliding Window](#sliding-window) | 1 / 9  |
 | [Stack](#stack) | 0 / 14  |
 | [Binary Search](#binary-search) | 1 / 14  |
-| [Linked List](#linked-list) | 0 / 14  |
+| [Linked List](#linked-list) | 1 / 14  |
 | [Trees](#trees) | 0 / 23  |
 | [Heap / Priority Queue](#heap--priority-queue) | 0 / 12  |
 | [Backtracking](#backtracking) | 0 / 17  |
@@ -134,11 +134,11 @@ My solutions to the [NeetCode 250](https://neetcode.io/practice/practice/neetcod
 
 ## Linked List
 
-0 / 14 solved
+1 / 14 solved
 
 | | Problem | Difficulty | Solution |
 |---|---|---|---|
-| ⬜ | [Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | 🟢 Easy |  |
+| ✅ | [Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | 🟢 Easy | [Code](0206-reverse-linked-list/) |
 | ⬜ | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | 🟢 Easy |  |
 | ⬜ | [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) | 🟢 Easy |  |
 | ⬜ | [Reorder List](https://leetcode.com/problems/reorder-list/) | 🟡 Medium |  |
