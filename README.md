@@ -2,13 +2,13 @@
 
 My solutions to the [NeetCode 250](https://neetcode.io/practice/practice/neetcode250), grouped by topic. Solutions are pushed from LeetCode by [LeetHub](https://github.com/arunbhardwaj/LeetHub-2.0); this index is rebuilt automatically on every push. When I submit another approach to a problem, the earlier ones are kept as `approach-1`, `approach-2`, … in its folder.
 
-**Progress: 22 / 250** `██░░░░░░░░░░░░░░░░░░` 8%
+**Progress: 23 / 250** `██░░░░░░░░░░░░░░░░░░` 9%
 
 | Topic | Solved |
 |---|---|
 | [Arrays & Hashing](#arrays--hashing) | 9 / 22  |
 | [Two Pointers](#two-pointers) | 5 / 13  |
-| [Sliding Window](#sliding-window) | 1 / 9  |
+| [Sliding Window](#sliding-window) | 2 / 9  |
 | [Stack](#stack) | 0 / 14  |
 | [Binary Search](#binary-search) | 4 / 14  |
 | [Linked List](#linked-list) | 3 / 14  |
@@ -76,12 +76,12 @@ My solutions to the [NeetCode 250](https://neetcode.io/practice/practice/neetcod
 
 ## Sliding Window
 
-1 / 9 solved
+2 / 9 solved
 
 | | Problem | Difficulty | Solution |
 |---|---|---|---|
 | ✅ | [Contains Duplicate II](https://leetcode.com/problems/contains-duplicate-ii/) | 🟢 Easy | [Code](0219-contains-duplicate-ii/) |
-| ⬜ | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | 🟢 Easy |  |
+| ✅ | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | 🟢 Easy | [Code](0121-best-time-to-buy-and-sell-stock/) |
 | ⬜ | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | 🟡 Medium |  |
 | ⬜ | [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) | 🟡 Medium |  |
 | ⬜ | [Permutation in String](https://leetcode.com/problems/permutation-in-string/) | 🟡 Medium |  |
