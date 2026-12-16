@@ -2,7 +2,7 @@
 
 My solutions to the [NeetCode 250](https://neetcode.io/practice/practice/neetcode250), grouped by topic. Solutions are pushed from LeetCode by [LeetHub](https://github.com/arunbhardwaj/LeetHub-2.0); this index is rebuilt automatically on every push. When I submit another approach to a problem, the earlier ones are kept as `approach-1`, `approach-2`, … in its folder.
 
-**Progress: 27 / 250** `██░░░░░░░░░░░░░░░░░░` 10%
+**Progress: 28 / 250** `██░░░░░░░░░░░░░░░░░░` 11%
 
 | Topic | Solved |
 |---|---|
@@ -12,7 +12,7 @@ My solutions to the [NeetCode 250](https://neetcode.io/practice/practice/neetcod
 | [Stack](#stack) | 4 / 14  |
 | [Binary Search](#binary-search) | 4 / 14  |
 | [Linked List](#linked-list) | 3 / 14  |
-| [Trees](#trees) | 0 / 23  |
+| [Trees](#trees) | 1 / 23  |
 | [Heap / Priority Queue](#heap--priority-queue) | 0 / 12  |
 | [Backtracking](#backtracking) | 0 / 17  |
 | [Tries](#tries) | 0 / 4  |
@@ -155,11 +155,11 @@ My solutions to the [NeetCode 250](https://neetcode.io/practice/practice/neetcod
 
 ## Trees
 
-0 / 23 solved
+1 / 23 solved
 
 | | Problem | Difficulty | Solution |
 |---|---|---|---|
-| ⬜ | [Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal/) | 🟢 Easy |  |
+| ✅ | [Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal/) | 🟢 Easy | [Code](0094-binary-tree-inorder-traversal/) |
 | ⬜ | [Binary Tree Preorder Traversal](https://leetcode.com/problems/binary-tree-preorder-traversal/) | 🟢 Easy |  |
 | ⬜ | [Binary Tree Postorder Traversal](https://leetcode.com/problems/binary-tree-postorder-traversal/) | 🟢 Easy |  |
 | ⬜ | [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | 🟢 Easy |  |
