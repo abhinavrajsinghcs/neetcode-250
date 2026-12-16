@@ -2,7 +2,7 @@
 
 My solutions to the [NeetCode 250](https://neetcode.io/practice/practice/neetcode250), grouped by topic. Solutions are pushed from LeetCode by [LeetHub](https://github.com/arunbhardwaj/LeetHub-2.0); this index is rebuilt automatically on every push. When I submit another approach to a problem, the earlier ones are kept as `approach-1`, `approach-2`, … in its folder.
 
-**Progress: 33 / 250** `███░░░░░░░░░░░░░░░░░` 13%
+**Progress: 34 / 250** `███░░░░░░░░░░░░░░░░░` 13%
 
 | Topic | Solved |
 |---|---|
@@ -23,7 +23,7 @@ My solutions to the [NeetCode 250](https://neetcode.io/practice/practice/neetcod
 | [Greedy](#greedy) | 0 / 14  |
 | [Intervals](#intervals) | 0 / 7  |
 | [Math & Geometry](#math--geometry) | 0 / 13  |
-| [Bit Manipulation](#bit-manipulation) | 1 / 10  |
+| [Bit Manipulation](#bit-manipulation) | 2 / 10  |
 
 ## Arrays & Hashing
 
@@ -386,12 +386,12 @@ My solutions to the [NeetCode 250](https://neetcode.io/practice/practice/neetcod
 
 ## Bit Manipulation
 
-1 / 10 solved
+2 / 10 solved
 
 | | Problem | Difficulty | Solution |
 |---|---|---|---|
 | ✅ | [Single Number](https://leetcode.com/problems/single-number/) | 🟢 Easy | [Code](0136-single-number/) |
-| ⬜ | [Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/) | 🟢 Easy |  |
+| ✅ | [Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/) | 🟢 Easy | [Code](0191-number-of-1-bits/) |
 | ⬜ | [Counting Bits](https://leetcode.com/problems/counting-bits/) | 🟢 Easy |  |
 | ⬜ | [Add Binary](https://leetcode.com/problems/add-binary/) | 🟢 Easy |  |
 | ⬜ | [Reverse Bits](https://leetcode.com/problems/reverse-bits/) | 🟢 Easy |  |
