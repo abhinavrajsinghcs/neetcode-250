@@ -2,12 +2,12 @@
 
 My solutions to the [NeetCode 250](https://neetcode.io/practice/practice/neetcode250), grouped by topic. Solutions are pushed from LeetCode by [LeetHub](https://github.com/arunbhardwaj/LeetHub-2.0); this index is rebuilt automatically on every push. When I submit another approach to a problem, the earlier ones are kept as `approach-1`, `approach-2`, … in its folder.
 
-**Progress: 41 / 250** `███░░░░░░░░░░░░░░░░░` 16%
+**Progress: 42 / 250** `███░░░░░░░░░░░░░░░░░` 16%
 
 | Topic | Solved |
 |---|---|
 | [Arrays & Hashing](#arrays--hashing) | 9 / 22  |
-| [Two Pointers](#two-pointers) | 5 / 13  |
+| [Two Pointers](#two-pointers) | 6 / 13  |
 | [Sliding Window](#sliding-window) | 2 / 9  |
 | [Stack](#stack) | 4 / 14  |
 | [Binary Search](#binary-search) | 4 / 14  |
@@ -56,13 +56,13 @@ My solutions to the [NeetCode 250](https://neetcode.io/practice/practice/neetcod
 
 ## Two Pointers
 
-5 / 13 solved
+6 / 13 solved
 
 | | Problem | Difficulty | Solution |
 |---|---|---|---|
 | ✅ | [Reverse String](https://leetcode.com/problems/reverse-string/) | 🟢 Easy | [Code](0344-reverse-string/) |
 | ✅ | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | 🟢 Easy | [Code](0125-valid-palindrome/) |
-| ⬜ | [Valid Palindrome II](https://leetcode.com/problems/valid-palindrome-ii/) | 🟢 Easy |  |
+| ✅ | [Valid Palindrome II](https://leetcode.com/problems/valid-palindrome-ii/) | 🟢 Easy | [Code](0680-valid-palindrome-ii/) |
 | ✅ | [Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately/) | 🟢 Easy | [Code](1768-merge-strings-alternately/) |
 | ✅ | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | 🟢 Easy | [Code](0088-merge-sorted-array/) |
 | ✅ | [Remove Duplicates From Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | 🟢 Easy | [Code](0026-remove-duplicates-from-sorted-array/) |
