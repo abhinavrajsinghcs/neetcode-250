@@ -2,7 +2,7 @@
 
 My solutions to the [NeetCode 250](https://neetcode.io/practice/practice/neetcode250), grouped by topic. Solutions are pushed from LeetCode by [LeetHub](https://github.com/arunbhardwaj/LeetHub-2.0); this index is rebuilt automatically on every push. When I submit another approach to a problem, the earlier ones are kept as `approach-1`, `approach-2`, … in its folder.
 
-**Progress: 40 / 250** `███░░░░░░░░░░░░░░░░░` 16%
+**Progress: 41 / 250** `███░░░░░░░░░░░░░░░░░` 16%
 
 | Topic | Solved |
 |---|---|
@@ -12,7 +12,7 @@ My solutions to the [NeetCode 250](https://neetcode.io/practice/practice/neetcod
 | [Stack](#stack) | 4 / 14  |
 | [Binary Search](#binary-search) | 4 / 14  |
 | [Linked List](#linked-list) | 3 / 14  |
-| [Trees](#trees) | 6 / 23  |
+| [Trees](#trees) | 7 / 23  |
 | [Heap / Priority Queue](#heap--priority-queue) | 0 / 12  |
 | [Backtracking](#backtracking) | 0 / 17  |
 | [Tries](#tries) | 0 / 4  |
@@ -155,7 +155,7 @@ My solutions to the [NeetCode 250](https://neetcode.io/practice/practice/neetcod
 
 ## Trees
 
-6 / 23 solved
+7 / 23 solved
 
 | | Problem | Difficulty | Solution |
 |---|---|---|---|
@@ -167,7 +167,7 @@ My solutions to the [NeetCode 250](https://neetcode.io/practice/practice/neetcod
 | ✅ | [Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/) | 🟢 Easy | [Code](0543-diameter-of-binary-tree/) |
 | ✅ | [Balanced Binary Tree](https://leetcode.com/problems/balanced-binary-tree/) | 🟢 Easy | [Code](0110-balanced-binary-tree/) |
 | ✅ | [Same Tree](https://leetcode.com/problems/same-tree/) | 🟢 Easy | [Code](0100-same-tree/) |
-| ⬜ | [Subtree of Another Tree](https://leetcode.com/problems/subtree-of-another-tree/) | 🟢 Easy |  |
+| ✅ | [Subtree of Another Tree](https://leetcode.com/problems/subtree-of-another-tree/) | 🟢 Easy | [Code](0572-subtree-of-another-tree/) |
 | ⬜ | [Lowest Common Ancestor of a Binary Search Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/) | 🟡 Medium |  |
 | ⬜ | [Insert into a Binary Search Tree](https://leetcode.com/problems/insert-into-a-binary-search-tree/) | 🟡 Medium |  |
 | ⬜ | [Delete Node in a BST](https://leetcode.com/problems/delete-node-in-a-bst/) | 🟡 Medium |  |
