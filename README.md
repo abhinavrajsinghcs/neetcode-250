@@ -2,7 +2,7 @@
 
 My solutions to the [NeetCode 250](https://neetcode.io/practice/practice/neetcode250), grouped by topic. Solutions are pushed from LeetCode by [LeetHub](https://github.com/arunbhardwaj/LeetHub-2.0); this index is rebuilt automatically on every push. When I submit another approach to a problem, the earlier ones are kept as `approach-1`, `approach-2`, … in its folder.
 
-**Progress: 46 / 250** `████░░░░░░░░░░░░░░░░` 18%
+**Progress: 47 / 250** `████░░░░░░░░░░░░░░░░` 18%
 
 | Topic | Solved |
 |---|---|
@@ -22,7 +22,7 @@ My solutions to the [NeetCode 250](https://neetcode.io/practice/practice/neetcod
 | [2-D Dynamic Programming](#2-d-dynamic-programming) | 0 / 16  |
 | [Greedy](#greedy) | 0 / 14  |
 | [Intervals](#intervals) | 0 / 7  |
-| [Math & Geometry](#math--geometry) | 2 / 13  |
+| [Math & Geometry](#math--geometry) | 3 / 13  |
 | [Bit Manipulation](#bit-manipulation) | 6 / 10  |
 
 ## Arrays & Hashing
@@ -366,14 +366,14 @@ My solutions to the [NeetCode 250](https://neetcode.io/practice/practice/neetcod
 
 ## Math & Geometry
 
-2 / 13 solved
+3 / 13 solved
 
 | | Problem | Difficulty | Solution |
 |---|---|---|---|
 | ⬜ | [Excel Sheet Column Title](https://leetcode.com/problems/excel-sheet-column-title/) | 🟢 Easy |  |
 | ⬜ | [Greatest Common Divisor of Strings](https://leetcode.com/problems/greatest-common-divisor-of-strings/) | 🟢 Easy |  |
 | ⬜ | [Insert Greatest Common Divisors in Linked List](https://leetcode.com/problems/insert-greatest-common-divisors-in-linked-list/) | 🟡 Medium |  |
-| ⬜ | [Transpose Matrix](https://leetcode.com/problems/transpose-matrix/) | 🟢 Easy |  |
+| ✅ | [Transpose Matrix](https://leetcode.com/problems/transpose-matrix/) | 🟢 Easy | [Code](0867-transpose-matrix/) |
 | ⬜ | [Rotate Image](https://leetcode.com/problems/rotate-image/) | 🟡 Medium |  |
 | ⬜ | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | 🟡 Medium |  |
 | ⬜ | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/) | 🟡 Medium |  |
