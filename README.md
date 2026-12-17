@@ -2,7 +2,7 @@
 
 My solutions to the [NeetCode 250](https://neetcode.io/practice/practice/neetcode250), grouped by topic. Solutions are pushed from LeetCode by [LeetHub](https://github.com/arunbhardwaj/LeetHub-2.0); this index is rebuilt automatically on every push. When I submit another approach to a problem, the earlier ones are kept as `approach-1`, `approach-2`, … in its folder.
 
-**Progress: 45 / 250** `████░░░░░░░░░░░░░░░░` 18%
+**Progress: 46 / 250** `████░░░░░░░░░░░░░░░░` 18%
 
 | Topic | Solved |
 |---|---|
@@ -22,7 +22,7 @@ My solutions to the [NeetCode 250](https://neetcode.io/practice/practice/neetcod
 | [2-D Dynamic Programming](#2-d-dynamic-programming) | 0 / 16  |
 | [Greedy](#greedy) | 0 / 14  |
 | [Intervals](#intervals) | 0 / 7  |
-| [Math & Geometry](#math--geometry) | 1 / 13  |
+| [Math & Geometry](#math--geometry) | 2 / 13  |
 | [Bit Manipulation](#bit-manipulation) | 6 / 10  |
 
 ## Arrays & Hashing
@@ -366,7 +366,7 @@ My solutions to the [NeetCode 250](https://neetcode.io/practice/practice/neetcod
 
 ## Math & Geometry
 
-1 / 13 solved
+2 / 13 solved
 
 | | Problem | Difficulty | Solution |
 |---|---|---|---|
@@ -378,7 +378,7 @@ My solutions to the [NeetCode 250](https://neetcode.io/practice/practice/neetcod
 | ⬜ | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | 🟡 Medium |  |
 | ⬜ | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/) | 🟡 Medium |  |
 | ✅ | [Happy Number](https://leetcode.com/problems/happy-number/) | 🟢 Easy | [Code](0202-happy-number/) |
-| ⬜ | [Plus One](https://leetcode.com/problems/plus-one/) | 🟢 Easy |  |
+| ✅ | [Plus One](https://leetcode.com/problems/plus-one/) | 🟢 Easy | [Code](0066-plus-one/) |
 | ⬜ | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | 🟢 Easy |  |
 | ⬜ | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | 🟡 Medium |  |
 | ⬜ | [Multiply Strings](https://leetcode.com/problems/multiply-strings/) | 🟡 Medium |  |
