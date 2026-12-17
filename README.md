@@ -2,7 +2,7 @@
 
 My solutions to the [NeetCode 250](https://neetcode.io/practice/practice/neetcode250), grouped by topic. Solutions are pushed from LeetCode by [LeetHub](https://github.com/arunbhardwaj/LeetHub-2.0); this index is rebuilt automatically on every push. When I submit another approach to a problem, the earlier ones are kept as `approach-1`, `approach-2`, … in its folder.
 
-**Progress: 43 / 250** `███░░░░░░░░░░░░░░░░░` 17%
+**Progress: 44 / 250** `████░░░░░░░░░░░░░░░░` 17%
 
 | Topic | Solved |
 |---|---|
@@ -13,7 +13,7 @@ My solutions to the [NeetCode 250](https://neetcode.io/practice/practice/neetcod
 | [Binary Search](#binary-search) | 4 / 14  |
 | [Linked List](#linked-list) | 3 / 14  |
 | [Trees](#trees) | 7 / 23  |
-| [Heap / Priority Queue](#heap--priority-queue) | 1 / 12  |
+| [Heap / Priority Queue](#heap--priority-queue) | 2 / 12  |
 | [Backtracking](#backtracking) | 0 / 17  |
 | [Tries](#tries) | 0 / 4  |
 | [Graphs](#graphs) | 0 / 21  |
@@ -185,12 +185,12 @@ My solutions to the [NeetCode 250](https://neetcode.io/practice/practice/neetcod
 
 ## Heap / Priority Queue
 
-1 / 12 solved
+2 / 12 solved
 
 | | Problem | Difficulty | Solution |
 |---|---|---|---|
 | ✅ | [Kth Largest Element in a Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream/) | 🟢 Easy | [Code](0703-kth-largest-element-in-a-stream/) |
-| ⬜ | [Last Stone Weight](https://leetcode.com/problems/last-stone-weight/) | 🟢 Easy |  |
+| ✅ | [Last Stone Weight](https://leetcode.com/problems/last-stone-weight/) | 🟢 Easy | [Code](1046-last-stone-weight/) |
 | ⬜ | [K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin/) | 🟡 Medium |  |
 | ⬜ | [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | 🟡 Medium |  |
 | ⬜ | [Task Scheduler](https://leetcode.com/problems/task-scheduler/) | 🟡 Medium |  |
