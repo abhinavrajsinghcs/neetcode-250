@@ -394,7 +394,7 @@ My solutions to the [NeetCode 250](https://neetcode.io/practice/practice/neetcod
 | ✅ | [Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/) | 🟢 Easy | [Code](0191-number-of-1-bits/) |
 | ✅ | [Counting Bits](https://leetcode.com/problems/counting-bits/) | 🟢 Easy | [Code](0338-counting-bits/) |
 | ✅ | [Add Binary](https://leetcode.com/problems/add-binary/) | 🟢 Easy | [Code](0067-add-binary/) |
-| ✅ | [Reverse Bits](https://leetcode.com/problems/reverse-bits/) | 🟢 Easy | [Code](0190-reverse-bits/) |
+| ✅ | [Reverse Bits](https://leetcode.com/problems/reverse-bits/) | 🟢 Easy | [Code](0190-reverse-bits/) · 2 approaches |
 | ⬜ | [Missing Number](https://leetcode.com/problems/missing-number/) | 🟢 Easy |  |
 | ⬜ | [Sum of Two Integers](https://leetcode.com/problems/sum-of-two-integers/) | 🟡 Medium |  |
 | ⬜ | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | 🟡 Medium |  |
