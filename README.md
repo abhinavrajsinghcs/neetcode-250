@@ -2,7 +2,7 @@
 
 My solutions to the [NeetCode 250](https://neetcode.io/practice/practice/neetcode250), grouped by topic. Solutions are pushed from LeetCode by [LeetHub](https://github.com/arunbhardwaj/LeetHub-2.0); this index is rebuilt automatically on every push. When I submit another approach to a problem, the earlier ones are kept as `approach-1`, `approach-2`, … in its folder.
 
-**Progress: 49 / 250** `████░░░░░░░░░░░░░░░░` 19%
+**Progress: 50 / 250** `████░░░░░░░░░░░░░░░░` 20%
 
 | Topic | Solved |
 |---|---|
@@ -16,7 +16,7 @@ My solutions to the [NeetCode 250](https://neetcode.io/practice/practice/neetcod
 | [Heap / Priority Queue](#heap--priority-queue) | 2 / 12  |
 | [Backtracking](#backtracking) | 0 / 17  |
 | [Tries](#tries) | 0 / 4  |
-| [Graphs](#graphs) | 0 / 21  |
+| [Graphs](#graphs) | 1 / 21  |
 | [Advanced Graphs](#advanced-graphs) | 0 / 10  |
 | [1-D Dynamic Programming](#1-d-dynamic-programming) | 2 / 17  |
 | [2-D Dynamic Programming](#2-d-dynamic-programming) | 0 / 16  |
@@ -239,11 +239,11 @@ My solutions to the [NeetCode 250](https://neetcode.io/practice/practice/neetcod
 
 ## Graphs
 
-0 / 21 solved
+1 / 21 solved
 
 | | Problem | Difficulty | Solution |
 |---|---|---|---|
-| ⬜ | [Island Perimeter](https://leetcode.com/problems/island-perimeter/) | 🟢 Easy |  |
+| ✅ | [Island Perimeter](https://leetcode.com/problems/island-perimeter/) | 🟢 Easy | [Code](0463-island-perimeter/) |
 | ⬜ | [Verifying an Alien Dictionary](https://leetcode.com/problems/verifying-an-alien-dictionary/) | 🟢 Easy |  |
 | ⬜ | [Find the Town Judge](https://leetcode.com/problems/find-the-town-judge/) | 🟢 Easy |  |
 | ⬜ | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | 🟡 Medium |  |
